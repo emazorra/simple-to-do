@@ -36,6 +36,11 @@ function App() {
 
   const handleToggleComplete = (taskId) => {
 
+    const updatedTask = tasks.find((taskId)=> tasks._id === taskId);
+
+
+    
+
     fetch(`/tasks/${taskId}`, {
       method: 'PATCH',
       headers: {
